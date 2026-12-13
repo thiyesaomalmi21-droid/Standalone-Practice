@@ -11,10 +11,10 @@
    <children>
       <Button fx:id="addbtn" layoutX="316.0" layoutY="99.0" mnemonicParsing="false" onAction="#addName" text="Add" />
       <TextField fx:id="txtName" layoutX="70.0" layoutY="50.0" promptText="enter name" />
-      <TableView layoutX="122.0" layoutY="169.0" prefHeight="200.0" prefWidth="196.0">
+      <TableView fx:id="table" layoutX="122.0" layoutY="169.0" prefHeight="200.0" prefWidth="196.0">
         <columns>
-          <TableColumn prefWidth="96.79998779296875" text="C1" />
-          <TableColumn prefWidth="102.39999389648438" text="C2" />
+          <TableColumn fx:id="nameColumn" prefWidth="96.79998779296875" text="Name" />
+          <TableColumn fx:id="ageColumn" prefWidth="102.39999389648438" text="Age" />
         </columns>
       </TableView>
       <TextField fx:id="txtAge" layoutX="70.0" layoutY="86.0" promptText="enter age" />
