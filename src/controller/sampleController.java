@@ -17,6 +17,6 @@ public class sampleController {
     public void addName(ActionEvent actionEvent) {
         String name=txtName.getText();
         int age=Integer.parse(txtAge.getText());
-        new Student(name,age);
+        Student student=new Student(name,age);
     }
 }
